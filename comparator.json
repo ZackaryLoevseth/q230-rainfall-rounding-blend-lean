@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q230.row_mode_mono",
+    "Q230.blend_interval",
+    "Q230.robust_row_iff",
+    "Q230.favorable_row_iff",
+    "Q230.mam_20_conflicts",
+    "Q230.mam_20_robust_witnesses",
+    "Q230.jul_20_conflict",
+    "Q230.jul_20_robust_witness",
+    "Q230.mam_dual_identity",
+    "Q230.mam_dual_bound",
+    "Q230.mam_dual_strict_mono",
+    "Q230.mam_dual_equality",
+    "Q230.jul_exact_values",
+    "Q230.jul_optimal_lower",
+    "Q230.jul_unique_optimum",
+    "Q230.jul_attainment",
+    "Q230.edge_root_exact",
+    "Q230.mam_binding_root",
+    "Q230.mam_edge_slack",
+    "Q230.mam_attainment",
+    "Q230.mam_root_dual_zero",
+    "Q230.mam_global_minimum",
+    "Q230.mam_unique_minimum",
+    "Q230.mam_dual_bracket",
+    "Q230.mam_favorable_exact_bracket",
+    "Q230.mam_center_exact_bracket",
+    "Q230.mam_adverse_exact_bracket",
+    "Q230.mam_adverse_refit_lower",
+    "Q230.jul_adverse_refit_lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

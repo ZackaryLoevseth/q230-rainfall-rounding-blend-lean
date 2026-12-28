@@ -1,0 +1,276 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Sharp rounding-robust printed rainfall blend bounds — scoped Lean companion",
+    "description": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.OC"
+    ],
+    "msc2020": [
+      "90C25",
+      "62P12"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sharp rounding-robust printed rainfall blend bounds",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Q230 reviewed latex/main.tex SHA256 764b4abfc3ac3e4b2534fa3b04fcf207e812d2bdd02ce5976cae63ea941f51af; manuscript source, no public identifier asserted",
+      "relationship": "formalizes",
+      "note": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe."
+    }
+  ],
+  "status": {
+    "scope": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "AI-assisted formalization and verification; no human contribution attestation asserted. Proposed release metadata requires author approval."
+  },
+  "fidelity": {
+    "divergences": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent exact statement fidelity review passed; prior pinned direct compiler and target axiom audit passed. No new compilation from this release proposal, official full mechanical run and registration pending."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.row_mode_mono",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.blend_interval",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.robust_row_iff",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.favorable_row_iff",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_20_conflicts",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_20_robust_witnesses",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.jul_20_conflict",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.jul_20_robust_witness",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_dual_identity",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_dual_bound",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_dual_strict_mono",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_dual_equality",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.jul_exact_values",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.jul_optimal_lower",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.jul_unique_optimum",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.jul_attainment",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.edge_root_exact",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_binding_root",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_edge_slack",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_attainment",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_root_dual_zero",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_global_minimum",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_unique_minimum",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_dual_bracket",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_favorable_exact_bracket",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_center_exact_bracket",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_adverse_exact_bracket",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.mam_adverse_refit_lower",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      },
+      {
+        "source": "Only the 32 printed cells of Sunil et al. arXiv:2612.10419v1 Table 3, WFS day-1 seasonal means (MAM and July plus September, not all JJAS). Deterministic four-row, three-reference simplex, relative-to-blend and independent closed 0.005 mm/day cell-interval rounding model. Exact 20% minimal conflicts and robust witnesses, actual three-mode global minimax lower/attainment/unique optimum, MAM algebraic root/dual brackets and July+September rational optima, adverse refit lower inequalities. Not raw data validation, forecast validity/skill, no physical inference; no complete joint optimization continuity, possible-value interval, extreme refit range, full 102-certificate replay or source extraction. Prior reference sensitivity credited to Sunil et al., convex feasibility to Boyd–Vandenberghe.",
+        "lean": "Q230.jul_adverse_refit_lower",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; see theorem hypotheses. No full-paper certification."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}

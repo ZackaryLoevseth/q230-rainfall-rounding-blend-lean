@@ -1,0 +1,1 @@
+29 exact target axiom lines are retained from the reviewed original direct kernel logs; path-bearing warnings and private build metadata omitted. The proposal was assembled without recompilation. Official full mechanical preflight remains pending.
